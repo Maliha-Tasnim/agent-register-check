@@ -1,0 +1,4 @@
+{
+  "askedBy": "Sales operations",
+  "request": "We'd like an agent that reads our meeting notes in the CRM after each customer call, writes a short follow-up email in the seller's name and saves it as a draft. Customers' names are in the notes. Questions to sam@example.com or +358 40 000 0000."
+}

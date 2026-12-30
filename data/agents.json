@@ -1,0 +1,78 @@
+[
+  {
+    "id": "website-chat",
+    "job": "Answers customers' questions on the website",
+    "owner": "Customer service manager",
+    "status": "live",
+    "answers": { "exposure": "public", "personalData": "yes", "aboutPeople": "no", "acts": "draft", "publishes": "yes" },
+    "evidence": {
+      "data-removed": "Masking step, tested 2026-10-02",
+      "data-check": "Screening note, 2026-09-28",
+      "content-check": "Answers come only from approved help articles"
+    },
+    "tested": { "what": "whole agent", "pastCases": 60, "right": 55 },
+    "lastReview": "2026-10-05"
+  },
+  {
+    "id": "ticket-labels",
+    "job": "Sorts support tickets by topic and urgency",
+    "owner": "Support lead",
+    "status": "live",
+    "answers": { "exposure": "staff", "personalData": "yes", "aboutPeople": "no", "acts": "change", "publishes": "no" },
+    "evidence": {
+      "data-removed": "Masking step, tested 2026-08-12",
+      "data-check": "Screening note, 2026-08-10",
+      "limited-access": "Its account can edit the label field only",
+      "action-log": "Log sample, August 2026",
+      "stop-switch": "Support lead, step 4 in the guide"
+    },
+    "tested": { "what": "whole agent", "pastCases": 100, "right": 91 },
+    "lastReview": "2026-06-15"
+  },
+  {
+    "id": "renewal-drafts",
+    "job": "Drafts emails to customers whose contract is at risk",
+    "owner": "Account manager lead",
+    "status": "live",
+    "answers": { "exposure": "staff", "personalData": "yes", "aboutPeople": "no", "acts": "draft", "publishes": "no" },
+    "evidence": {
+      "data-removed": "Masking step, tested 2026-11-03",
+      "data-check": "Screening note, 2026-11-01"
+    },
+    "tested": { "what": "whole agent", "pastCases": 40, "right": 35 },
+    "lastReview": "2026-11-09"
+  },
+  {
+    "id": "cv-ranking",
+    "job": "Ranks job applicants for the first interview",
+    "owner": "",
+    "status": "proposed",
+    "answers": { "exposure": "staff", "personalData": "yes", "aboutPeople": "supports", "acts": "read", "publishes": "no" },
+    "evidence": {},
+    "tested": null,
+    "lastReview": ""
+  },
+  {
+    "id": "invoice-match",
+    "job": "Matches supplier invoices to orders and books them",
+    "owner": "Finance manager",
+    "status": "trial",
+    "answers": { "exposure": "staff", "personalData": "no", "aboutPeople": "no", "acts": "change", "publishes": "no" },
+    "evidence": {
+      "limited-access": "Its account can book invoices under 1,000 euros",
+      "action-log": "Booking log"
+    },
+    "tested": { "what": "model only", "pastCases": 50, "right": 47 },
+    "lastReview": ""
+  },
+  {
+    "id": "outage-summary",
+    "job": "Writes a morning summary of network alarms",
+    "owner": "Network operations lead",
+    "status": "live",
+    "answers": { "exposure": "staff", "personalData": "no", "aboutPeople": "no", "acts": "read", "publishes": "no" },
+    "evidence": {},
+    "tested": { "what": "whole agent", "pastCases": 30, "right": 28 },
+    "lastReview": "2026-09-14"
+  }
+]

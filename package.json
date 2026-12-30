@@ -1,0 +1,14 @@
+{
+  "name": "agent-register-check",
+  "version": "1.0.0",
+  "description": "Checks a register of AI agents against governance rules and says what is missing, who owns it and what blocks go-live",
+  "main": "src/check.js",
+  "scripts": {
+    "check": "node src/cli.js",
+    "build": "node n8n/build-workflow.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": { "node": ">=20" },
+  "author": "Maliha Tasnim",
+  "license": "MIT"
+}
